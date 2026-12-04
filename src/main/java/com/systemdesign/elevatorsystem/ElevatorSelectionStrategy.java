@@ -6,6 +6,6 @@ import java.util.List;
 
 public interface ElevatorSelectionStrategy {
     ElevatorController selectElevator(List<ElevatorController> controllers,
-                                      int reqeustFloor,
+                                      int requestFloor,
                                       ElevatorDirection direction);
 }
